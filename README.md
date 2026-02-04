@@ -7,7 +7,7 @@ A curated list of papers on recent **Test-Time Adaptation (TTA) for Time Series*
 ### TTA for Time Series Forecasting
 
 - Battling the Non-stationarity in Time Series Forecasting via Test-time Adaptation, in *AAAI 2025*. [[link]](https://ojs.aaai.org/index.php/AAAI/article/view/33965) [[code]](https://github.com/kimanki/TAFAS)
-- Accurate Parameter-Efficient Test-Time Adaptation for Time Series Forecasting, in *ICML Workshop 2025*. [[link]](https://arxiv.org/abs/2506.23424v1) [[code]](https://github.com/BorealisAI/ PETSA)
+- Accurate Parameter-Efficient Test-Time Adaptation for Time Series Forecasting, in *ICML Workshop 2025*. [[link]](https://arxiv.org/abs/2506.23424v1) [[code]](https://github.com/BorealisAI/PETSA)
 - Lightweight Online Adaption for Time Series Foundation Model Forecasts, in *ICML 2025*. [[link]](https://openreview.net/forum?id=gAxYbvoOQz)
 - COSA: Context-aware Output-Space Adapter for Test-Time Adaptation in Time Series Forecasting, in *ICLR 2026*. [[link]](https://openreview.net/forum?id=L7Z5wBMPrW)
 
